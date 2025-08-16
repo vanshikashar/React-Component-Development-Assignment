@@ -1,3 +1,49 @@
+# 🎨 React Component Development Assignment
+
+This project contains two reusable UI components built with **React + TypeScript + TailwindCSS**, documented with **Storybook**.
+
+---
+
+## 🚀 Components
+
+### 1. InputField
+A flexible and accessible input component with multiple states and variants.
+
+**Features**
+- Label, placeholder, helper text, error message
+- States: disabled, invalid, loading
+- Variants: filled, outlined, ghost
+- Sizes: small, medium, large
+- Optional: clear button, password toggle
+- Light & dark theme support
+
+📸 Example:
+![InputField Example](./docs/images/inputfield.png)
+
+---
+
+### 2. DataTable
+A reusable table component with sorting and row selection.
+
+**Features**
+- Display tabular data
+- Column sorting (ascending/descending)
+- Row selection (single/multiple)
+- Loading state
+- Empty state
+
+📸 Example:
+![DataTable Example](./docs/images/datatable.png)
+
+---
+
+## 🛠️ Tech Stack
+- **React 18**
+- **TypeScript**
+- **TailwindCSS**
+- **Storybook**
+
+---
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -44,3 +90,10 @@ You don’t have to ever use `eject`. The curated feature set is suitable for sm
 You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
 
 To learn React, check out the [React documentation](https://reactjs.org/).
+
+
+#  Author
+
+Vanshika Sharma
+B.Tech (Computer Science - Data Science)
+Knowledge of React.js, Node.js, MongoDB, Python, Java, C
